@@ -64,19 +64,22 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ParadeDB is an open-source Postgres extension stack (pg_search for BM25 full-text search and pg_analytics for columnar OLAP) that turns PostgreSQL into a real-time search and analytics engine, positioned as an Elasticsearch alternative. Its interface is SQL over the PostgreSQL wire protocol - custom operators (@@@) and paradedb.* functions - not a REST API.
+ParadeDB brings BM25 full-text search, vector search (beta), filtering, faceting, aggregations, and joins to PostgreSQL through its open-source `pg_search` extension. Applications query ParadeDB with SQL over the PostgreSQL wire protocol using standard Postgres clients, drivers, and ORMs. The search index lives in Postgres and updates with the underlying table.
 
-**Areas:** Search · Full-Text Search · Analytics · PostgreSQL · Database · Elasticsearch Alternative
+**Areas:** Full-Text Search · Vector Search · Faceted Search · PostgreSQL · Elasticsearch Alternative
+
+## Deployment options
+
+ParadeDB offers self-managed Community and Enterprise editions. [ParadeDB Cloud](https://app.paradedb.com/) is a fully managed service in private preview, with access and pricing subject to approval. ParadeDB also offers managed deployments in your own cloud (BYOC). See the [official pricing page](https://www.paradedb.com/pricing) for plan details.
 
 ## ParadeDB on APIs.io
 
-Everything profiled for ParadeDB is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/paradedb/](https://apis.io/providers/paradedb/)** — or go straight to one of the APIs or properties below.
+The [ParadeDB provider page](https://apis.io/providers/paradedb/) links to the catalog entries below. For current SQL syntax and examples, see the [official documentation](https://www.paradedb.com/docs/start/introduction).
 
-### APIs (3)
+### APIs (2)
 
-- [ParadeDB pg_search (Full-Text Search)](https://apis.io/apis/paradedb/pg_search/) — BM25 full-text search inside Postgres via the pg_search extension, built on Tantivy. Consumed as SQL over the PostgreSQL wire protocol - BM25 indexes are…
-- [ParadeDB Analytics (pg_analytics)](https://apis.io/apis/paradedb/analytics/) — Columnar storage, fast aggregates, and OLAP-style analytics over Postgres data, powered by Apache DataFusion and Postgres parallel workers. Accessed…
-- [ParadeDB Postgres SQL Interface](https://apis.io/apis/paradedb/postgres-sql-interface/) — The primary integration surface for ParadeDB - the PostgreSQL wire protocol itself. Any standard Postgres client, driver, or ORM (psql, libpq, Drizzle,…
+- [ParadeDB pg_search](https://apis.io/apis/paradedb/pg_search/) — The PostgreSQL extension that provides BM25 search, vector retrieval, and search aggregations.
+- [ParadeDB Postgres SQL Interface](https://apis.io/apis/paradedb/postgres-sql-interface/) — Connect with standard Postgres clients and run search queries in SQL.
 
 ### Published properties
 
@@ -113,14 +116,15 @@ What the API costs to run, by operation.
 
 - [Paradedb Finops](https://apis.io/finops/paradedb/paradedb-finops/)
 
-## Where to find this API
+## Official ParadeDB resources
 
-Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
-
-- [Website](https://www.paradedb.com)
-- [Documentation](https://docs.paradedb.com)
-- [Blog](https://paradedb.com/blog)
-- [GitHub](https://github.com/paradedb)
+- [Website](https://www.paradedb.com/)
+- [Documentation](https://www.paradedb.com/docs/start/introduction)
+- [ParadeDB Cloud](https://app.paradedb.com/)
+- [Pricing](https://www.paradedb.com/pricing)
+- [System status](https://status.paradedb.com/)
+- [Blog](https://www.paradedb.com/blog)
+- [GitHub](https://github.com/paradedb/paradedb)
 
 ## API Evangelist rating
 
