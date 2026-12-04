@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ParadeDB brings BM25 full-text search, vector search (beta), filtering, faceting, aggregations, and joins to PostgreSQL through its open-source `pg_search` extension. Applications query ParadeDB with SQL over the PostgreSQL wire protocol using standard Postgres clients, drivers, and ORMs. The search index lives in Postgres and updates with the underlying table.
+ParadeDB brings BM25 full-text search, vector search, filtering, faceting, aggregations, and joins to PostgreSQL through its open-source `pg_search` extension. Applications query ParadeDB with SQL over the PostgreSQL wire protocol using standard Postgres clients, drivers, and ORMs. The search index lives in Postgres and updates with the underlying table.
 
 **Areas:** Full-Text Search · Vector Search · Faceted Search · PostgreSQL · Elasticsearch Alternative
 
