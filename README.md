@@ -72,15 +72,29 @@ ParadeDB is an open-source Postgres extension stack (pg_search for BM25 full-tex
 
 Everything profiled for ParadeDB is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/paradedb/](https://apis.io/providers/paradedb/)** — or go straight to one of the APIs or properties below.
 
-### APIs (3)
+### APIs (5)
 
-- [ParadeDB pg_search (Full-Text Search)](https://apis.io/apis/paradedb/pg_search/) — BM25 full-text search inside Postgres via the pg_search extension, built on Tantivy. Consumed as SQL over the PostgreSQL wire protocol - BM25 indexes are…
-- [ParadeDB Analytics (pg_analytics)](https://apis.io/apis/paradedb/analytics/) — Columnar storage, fast aggregates, and OLAP-style analytics over Postgres data, powered by Apache DataFusion and Postgres parallel workers. Accessed…
-- [ParadeDB Postgres SQL Interface](https://apis.io/apis/paradedb/postgres-sql-interface/) — The primary integration surface for ParadeDB - the PostgreSQL wire protocol itself. Any standard Postgres client, driver, or ORM (psql, libpq, Drizzle,…
+- [ParadeDB Postgres SQL Interface](https://apis.io/apis/paradedb/postgres-sql-interface/)
+- [ParadeDB Openapi.json API](https://apis.io/apis/paradedb/paradedb-openapi-json-api/) — The Openapi.json API from ParadeDB, for openapi.json.
+- [ParadeDB Openapi.yaml API](https://apis.io/apis/paradedb/paradedb-openapi-yaml-api/) — The Openapi.yaml API from ParadeDB, for openapi.yaml.
+- [ParadeDB Organizations API](https://apis.io/apis/paradedb/paradedb-organizations-api/) — The Organizations API from ParadeDB, for organizations.
+- [ParadeDB Whoami API](https://apis.io/apis/paradedb/paradedb-whoami-api/) — The Whoami API from ParadeDB, for whoami.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [ParadeDB Agentic Access](https://apis.io/agentic-access/paradedb/paradedb-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Paradedb Context](https://apis.io/jsonld/paradedb/paradedb-context/)
 
 #### Collections (1)
 
@@ -88,30 +102,37 @@ Postman and Open Collection request collections.
 
 - [ParadeDB SQL Interface (No REST API)](https://apis.io/collections/paradedb/open-paradedb/)
 
-#### Security (2)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ParadeDB API Rules](https://apis.io/rules/paradedb/paradedb-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Paradedb Domain Security](https://apis.io/security/paradedb/paradedb-domain-security/)
-- [Paradedb Vulnerability Disclosure](https://apis.io/security/paradedb/paradedb-vulnerability-disclosure/)
+- [ParadeDB Authentication](https://apis.io/security/paradedb/paradedb-authentication/)
+- [ParadeDB Domain Security](https://apis.io/security/paradedb/paradedb-domain-security/)
+- [ParadeDB Vulnerability Disclosure](https://apis.io/security/paradedb/paradedb-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Paradedb Plans Pricing](https://apis.io/plans/paradedb/paradedb-plans-pricing/)
+- [ParadeDB Plans Pricing](https://apis.io/plans/paradedb/paradedb-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Paradedb Rate Limits](https://apis.io/rate-limits/paradedb/paradedb-rate-limits/)
+- [ParadeDB Rate Limits](https://apis.io/rate-limits/paradedb/paradedb-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Paradedb Finops](https://apis.io/finops/paradedb/paradedb-finops/)
+- [ParadeDB Finops](https://apis.io/finops/paradedb/paradedb-finops/)
 
 ## Where to find this API
 
@@ -119,19 +140,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.paradedb.com)
 - [Documentation](https://docs.paradedb.com)
+- [Getting started](https://www.paradedb.com/docs/operate/deploy/logical-replication/getting-started)
+- [API reference](https://www.paradedb.com/docs/reference/overview)
+- [Pricing](https://www.paradedb.com/pricing)
+- [Sign up](https://auth.paradedb.com/sign-up)
+- [Changelog](https://www.paradedb.com/docs/project/changelog)
 - [Blog](https://paradedb.com/blog)
+- [Security](https://github.com/paradedb/paradedb/blob/main/SECURITY.md)
+- [Terms of service](https://www.paradedb.com/legal/terms)
+- [Privacy policy](https://www.paradedb.com/legal/privacy)
 - [GitHub](https://github.com/paradedb)
+- [Status](https://status.paradedb.com/)
 
 ## API Evangelist rating
 
-**Kin Score 18.7** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 21.7** — emerging · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 23.3 |
+| Contract quality | 29.7 |
 | Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Operational transparency | 21.1 |
 | Developer ergonomics | 19.0 |
 | Access clarity | 7.9 |
 
@@ -158,6 +188,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
 
 **Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
 
