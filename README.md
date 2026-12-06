@@ -72,13 +72,12 @@ ParadeDB is an open-source Postgres extension stack (pg_search for BM25 full-tex
 
 Everything profiled for ParadeDB is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/paradedb/](https://apis.io/providers/paradedb/)** — or go straight to one of the APIs or properties below.
 
-### APIs (5)
+### APIs (4)
 
-- [ParadeDB Postgres SQL Interface](https://apis.io/apis/paradedb/postgres-sql-interface/)
-- [ParadeDB Openapi.json API](https://apis.io/apis/paradedb/paradedb-openapi-json-api/) — The Openapi.json API from ParadeDB, for openapi.json.
-- [ParadeDB Openapi.yaml API](https://apis.io/apis/paradedb/paradedb-openapi-yaml-api/) — The Openapi.yaml API from ParadeDB, for openapi.yaml.
-- [ParadeDB Organizations API](https://apis.io/apis/paradedb/paradedb-organizations-api/) — The Organizations API from ParadeDB, for organizations.
-- [ParadeDB Whoami API](https://apis.io/apis/paradedb/paradedb-whoami-api/) — The Whoami API from ParadeDB, for whoami.
+- [ParadeDB Openapi.json API](https://apis.io/apis/paradedb/paradedb-openapi-json-api/) — The Openapi.json API from ParadeDB — 1 operation(s) for openapi.json.
+- [ParadeDB Openapi.yaml API](https://apis.io/apis/paradedb/paradedb-openapi-yaml-api/) — The Openapi.yaml API from ParadeDB — 1 operation(s) for openapi.yaml.
+- [ParadeDB Organizations API](https://apis.io/apis/paradedb/paradedb-organizations-api/) — The Organizations API from ParadeDB — 16 operation(s) for organizations.
+- [ParadeDB Whoami API](https://apis.io/apis/paradedb/paradedb-whoami-api/) — The Whoami API from ParadeDB — 1 operation(s) for whoami.
 
 ### Published properties
 
@@ -154,18 +153,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 21.7** — emerging · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 23.0** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 29.7 |
+| Discoverability | 73.2 |
+| Contract quality | 33.2 |
 | Contract governance | 0.0 |
-| Operational transparency | 21.1 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 19.0 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 13.6** — agent-aware
+**Agent readiness 13.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -190,6 +189,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
 
