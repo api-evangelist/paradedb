@@ -64,20 +64,22 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ParadeDB is an open-source Postgres extension stack (pg_search for BM25 full-text search and pg_analytics for columnar OLAP) that turns PostgreSQL into a real-time search and analytics engine, positioned as an Elasticsearch alternative. Its interface is SQL over the PostgreSQL wire protocol - custom operators (@@@) and paradedb.* functions - not a REST API.
+ParadeDB brings BM25 full-text search, vector search, filtering, faceting, aggregations, and joins to PostgreSQL through its open-source `pg_search` extension. Applications query ParadeDB with SQL over the PostgreSQL wire protocol using standard Postgres clients, drivers, and ORMs. The search index lives in Postgres and updates with the underlying table.
 
-**Areas:** Search · Full-Text Search · Analytics · PostgreSQL · Database · Elasticsearch Alternative
+**Areas:** Full-Text Search · Vector Search · Faceted Search · PostgreSQL · Elasticsearch Alternative
+
+## Deployment options
+
+ParadeDB offers self-managed Community and Enterprise editions. [ParadeDB Cloud](https://app.paradedb.com/) is a fully managed service in private preview, with access and pricing subject to approval. ParadeDB also offers managed deployments in your own cloud (BYOC). See the [official pricing page](https://www.paradedb.com/pricing) for plan details.
 
 ## ParadeDB on APIs.io
 
-Everything profiled for ParadeDB is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/paradedb/](https://apis.io/providers/paradedb/)** — or go straight to one of the APIs or properties below.
+The [ParadeDB provider page](https://apis.io/providers/paradedb/) links to the catalog entries below. For current SQL syntax and examples, see the [official documentation](https://www.paradedb.com/docs/start/introduction).
 
-### APIs (4)
+### APIs (2)
 
-- [ParadeDB Openapi.json API](https://apis.io/apis/paradedb/paradedb-openapi-json-api/) — The Openapi.json API from ParadeDB — 1 operation(s) for openapi.json.
-- [ParadeDB Openapi.yaml API](https://apis.io/apis/paradedb/paradedb-openapi-yaml-api/) — The Openapi.yaml API from ParadeDB — 1 operation(s) for openapi.yaml.
-- [ParadeDB Organizations API](https://apis.io/apis/paradedb/paradedb-organizations-api/) — The Organizations API from ParadeDB — 16 operation(s) for organizations.
-- [ParadeDB Whoami API](https://apis.io/apis/paradedb/paradedb-whoami-api/) — The Whoami API from ParadeDB — 1 operation(s) for whoami.
+- [ParadeDB pg_search](https://apis.io/apis/paradedb/pg_search/) — The PostgreSQL extension that provides BM25 search, vector retrieval, and search aggregations.
+- [ParadeDB Postgres SQL Interface](https://apis.io/apis/paradedb/postgres-sql-interface/) — Connect with standard Postgres clients and run search queries in SQL.
 
 ### Published properties
 
@@ -133,23 +135,15 @@ What the API costs to run, by operation.
 
 - [ParadeDB Finops](https://apis.io/finops/paradedb/paradedb-finops/)
 
-## Where to find this API
+## Official ParadeDB resources
 
-Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
-
-- [Website](https://www.paradedb.com)
-- [Documentation](https://docs.paradedb.com)
-- [Getting started](https://www.paradedb.com/docs/operate/deploy/logical-replication/getting-started)
-- [API reference](https://www.paradedb.com/docs/reference/overview)
+- [Website](https://www.paradedb.com/)
+- [Documentation](https://www.paradedb.com/docs/start/introduction)
+- [ParadeDB Cloud](https://app.paradedb.com/)
 - [Pricing](https://www.paradedb.com/pricing)
-- [Sign up](https://auth.paradedb.com/sign-up)
-- [Changelog](https://www.paradedb.com/docs/project/changelog)
-- [Blog](https://paradedb.com/blog)
-- [Security](https://github.com/paradedb/paradedb/blob/main/SECURITY.md)
-- [Terms of service](https://www.paradedb.com/legal/terms)
-- [Privacy policy](https://www.paradedb.com/legal/privacy)
-- [GitHub](https://github.com/paradedb)
-- [Status](https://status.paradedb.com/)
+- [System status](https://status.paradedb.com/)
+- [Blog](https://www.paradedb.com/blog)
+- [GitHub](https://github.com/paradedb/paradedb)
 
 ## API Evangelist rating
 
