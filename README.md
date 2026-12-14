@@ -70,7 +70,7 @@ ParadeDB brings BM25 full-text search, vector search, filtering, faceting, aggre
 
 ## Deployment options
 
-ParadeDB offers self-managed Community and Enterprise editions. [ParadeDB Cloud](https://app.paradedb.com/) is a fully managed service in private preview, with access and pricing subject to approval. ParadeDB also offers managed deployments in your own cloud (BYOC). See the [official pricing page](https://www.paradedb.com/pricing) for plan details.
+ParadeDB offers self-managed Community and Enterprise editions. [ParadeDB Cloud](https://app.paradedb.com/) is a fully managed service. ParadeDB also offers managed deployments in your own cloud (BYOC). See the [official pricing page](https://www.paradedb.com/pricing) for plan details.
 
 ## ParadeDB on APIs.io
 
