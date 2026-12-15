@@ -64,22 +64,20 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ParadeDB brings BM25 full-text search, vector search, filtering, faceting, aggregations, and joins to PostgreSQL through its open-source `pg_search` extension. Applications query ParadeDB with SQL over the PostgreSQL wire protocol using standard Postgres clients, drivers, and ORMs. The search index lives in Postgres and updates with the underlying table.
+ParadeDB makes text and vector search, filters, facets, joins and aggregations fast inside Postgres through a single extension, pg_search, which handles both search and analytics with a custom index - writes update the index automatically, with nothing to sync to an external search engine. It is used over SQL on the PostgreSQL wire protocol, is open source under AGPL-3.0 (Community), sold as self-managed Enterprise and BYOC, and offered as ParadeDB Cloud, a fully managed platform in private preview whose Cloud API (api.paradedb.com) manages organizations, clusters and backups. ParadeDB also runs a public MCP server for its docs and website content.
 
-**Areas:** Full-Text Search · Vector Search · Faceted Search · PostgreSQL · Elasticsearch Alternative
-
-## Deployment options
-
-ParadeDB offers self-managed Community and Enterprise editions. [ParadeDB Cloud](https://app.paradedb.com/) is a fully managed service in private preview, with access and pricing subject to approval. ParadeDB also offers managed deployments in your own cloud (BYOC). See the [official pricing page](https://www.paradedb.com/pricing) for plan details.
+**Areas:** Search · Full-Text Search · Vector Search · Analytics · PostgreSQL · Database · Elasticsearch Alternative · Cloud
 
 ## ParadeDB on APIs.io
 
-The [ParadeDB provider page](https://apis.io/providers/paradedb/) links to the catalog entries below. For current SQL syntax and examples, see the [official documentation](https://www.paradedb.com/docs/start/introduction).
+Everything profiled for ParadeDB is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/paradedb/](https://apis.io/providers/paradedb/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (4)
 
-- [ParadeDB pg_search](https://apis.io/apis/paradedb/pg_search/) — The PostgreSQL extension that provides BM25 search, vector retrieval, and search aggregations.
-- [ParadeDB Postgres SQL Interface](https://apis.io/apis/paradedb/postgres-sql-interface/) — Connect with standard Postgres clients and run search queries in SQL.
+- [ParadeDB Cloud API - Specification](https://apis.io/apis/paradedb/paradedb-openapi-json-api/) — Serves the ParadeDB Cloud API OpenAPI description itself as JSON.
+- [ParadeDB Cloud API - Specification (YAML)](https://apis.io/apis/paradedb/paradedb-openapi-yaml-api/) — Serves the ParadeDB Cloud API OpenAPI description itself as YAML.
+- [ParadeDB Cloud Organizations API](https://apis.io/apis/paradedb/paradedb-organizations-api/) — Manages ParadeDB Cloud organizations and the managed clusters inside them - creating, inspecting, changing and backing up clusters on the fully managed…
+- [ParadeDB Cloud Whoami API](https://apis.io/apis/paradedb/paradedb-whoami-api/) — Returns the identity behind the ParadeDB Cloud API credential in use.
 
 ### Published properties
 
@@ -90,6 +88,16 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [ParadeDB Agentic Access](https://apis.io/agentic-access/paradedb/paradedb-agentic-access/)
+
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [Actor](https://apis.io/schemas/paradedb/paradedb-actor/)
+- [Backup](https://apis.io/schemas/paradedb/paradedb-backup/)
+- [BackupSchedule](https://apis.io/schemas/paradedb/paradedb-backup-schedule/)
+- [Cluster](https://apis.io/schemas/paradedb/paradedb-cluster/)
+- [ClusterChange](https://apis.io/schemas/paradedb/paradedb-cluster-change/)
 
 #### JSON-LD (1)
 
@@ -135,15 +143,24 @@ What the API costs to run, by operation.
 
 - [ParadeDB Finops](https://apis.io/finops/paradedb/paradedb-finops/)
 
-## Official ParadeDB resources
+## Where to find this API
 
-- [Website](https://www.paradedb.com/)
-- [Documentation](https://www.paradedb.com/docs/start/introduction)
-- [ParadeDB Cloud](https://app.paradedb.com/)
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.paradedb.com)
+- [Documentation](https://docs.paradedb.com/)
+- [Getting started](https://www.paradedb.com/docs/start/create-your-first-index)
+- [API reference](https://www.paradedb.com/docs/reference/overview)
 - [Pricing](https://www.paradedb.com/pricing)
-- [System status](https://status.paradedb.com/)
+- [Sign up](https://auth.paradedb.com/sign-up)
+- [Support](https://www.paradedb.com/contact)
+- [Changelog](https://www.paradedb.com/docs/project/changelog)
 - [Blog](https://www.paradedb.com/blog)
-- [GitHub](https://github.com/paradedb/paradedb)
+- [Security](https://github.com/paradedb/paradedb/blob/main/SECURITY.md)
+- [Terms of service](https://www.paradedb.com/legal/terms)
+- [Privacy policy](https://www.paradedb.com/legal/privacy)
+- [GitHub](https://github.com/paradedb)
+- [Status](https://status.paradedb.com/)
 
 ## API Evangelist rating
 
