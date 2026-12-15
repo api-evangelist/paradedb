@@ -66,7 +66,11 @@
 
 ParadeDB makes text and vector search, filters, facets, joins and aggregations fast inside Postgres through a single extension, pg_search, which handles both search and analytics with a custom index - writes update the index automatically, with nothing to sync to an external search engine. It is used over SQL on the PostgreSQL wire protocol, is open source under AGPL-3.0 (Community), sold as self-managed Enterprise and BYOC, and offered as ParadeDB Cloud, a fully managed platform in private preview whose Cloud API (api.paradedb.com) manages organizations, clusters and backups. ParadeDB also runs a public MCP server for its docs and website content.
 
-**Areas:** Search · Full-Text Search · Vector Search · Analytics · PostgreSQL · Database · Elasticsearch Alternative · Cloud
+**Areas:** Full-Text Search · Vector Search · Faceted Search · PostgreSQL · Elasticsearch Alternative
+
+## Deployment options
+
+ParadeDB offers self-managed Community and Enterprise editions. [ParadeDB Cloud](https://app.paradedb.com/) is a fully managed service. ParadeDB also offers managed deployments in your own cloud (BYOC). See the [official pricing page](https://www.paradedb.com/pricing) for plan details.
 
 ## ParadeDB on APIs.io
 
